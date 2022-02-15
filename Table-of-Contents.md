@@ -1,3 +1,0 @@
-<samp>
- · Modeling
-</samp>
