@@ -26,7 +26,10 @@ Response
 </samp>
 
 ```js
-SUCCESS { "code": 201, "message": "success" }
+SUCCESS { 
+  "code": 201, 
+  "message": "success"
+}
 ```
 ---
 
@@ -51,13 +54,16 @@ Response
 </samp>
 
 ```js
-SUCCESS { "code": 201, "accessToken": "eyJhbGci.efesffsfgse.asegasgas" }
+SUCCESS { 
+  "code": 201, 
+  "accessToken": "eyJhbGci.efesffsfgse.asegasgas" 
+}
 ```
 
 ---
 
 
-#### GET 
+#### INFO
 
 ```http
 GET /users/:id
@@ -77,7 +83,11 @@ Response
 </samp>
 
 ```js
-SUCCESS { "age": 30,  "email": "test@gmail.com", "phone": "010-0000-0000" }
+SUCCESS { 
+  "age": 30,  
+  "email": "test@gmail.com",
+  "phone": "010-0000-0000" 
+}
 ```
 
 
