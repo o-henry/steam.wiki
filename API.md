@@ -63,7 +63,7 @@ SUCCESS {
 ---
 
 
-#### INFO
+#### USER INFO
 
 ```http
 GET /users/:id
