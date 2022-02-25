@@ -1,5 +1,6 @@
 <div align="center">
 
-![stmysql](https://user-images.githubusercontent.com/48753593/155147212-07790459-8fd7-4458-bc36-b993c8a8f890.png)
+![s-new](https://user-images.githubusercontent.com/48753593/155647721-520c3e42-4df8-4b51-8071-9079d49294a1.png)
+
 
 </div>
