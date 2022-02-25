@@ -21,6 +21,34 @@ DTO
 dto가 필요한 이유를 적용하는 코드 
 </samp>
 
+<br />
+<br />
+
+```ts
+기존에 사용자명과 비밀번호를 통해서 login 하는 함수가 서비스 변경으로 인해 이메일을 추가로 입력해야 한다고 했을때,
+컨트롤러의 로그인 메서드와 의존성 주입된 서비스 코드를 모두 변경해야 한다.
+
+// controller..
+login(username, password, ++email){
+ return this.auth_service.login(username, password, ++email)
+}
+
+// service..
+login(username, password, ++email) {
+ //...
+}
+
+DTO를 활용하면 DTO 코드만 다루면 된다.
+
+interface LoginDto {
+ username: string
+ password: string
+ ++email: string
+}
+
+
+```
+
 ---
 
 <samp>
