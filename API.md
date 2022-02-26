@@ -26,10 +26,7 @@ Response
 </samp>
 
 ```js
-SUCCESS { 
-  "code": 201, 
-  "message": "success"
-}
+SUCCESS 201 CREATED 
 ```
 ---
 
@@ -54,9 +51,8 @@ Response
 </samp>
 
 ```js
-SUCCESS { 
-  "code": 201, 
-  "accessToken": "eyJhbGci.efesffsfgse.asegasgas" 
+SUCCESS 201 CREATED { 
+  "token": "eyJhbGci.efesffsfgse.asegasgas" 
 }
 ```
 
@@ -83,10 +79,11 @@ Response
 </samp>
 
 ```js
-SUCCESS { 
-  "age": 30,  
-  "email": "test@gmail.com",
-  "phone": "010-0000-0000" 
+SUCCESS 200 OK {
+    "username": "TomH",
+    "age": 22,
+    "email": "alphabet@gmail.com",
+    "phone": "010-0000-0000"
 }
 ```
 
