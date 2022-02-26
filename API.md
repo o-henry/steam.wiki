@@ -3,7 +3,7 @@
 #### SIGN UP
 
 ```http
-POST /users
+POST /v1/users/signup
 ```
 
 <samp>
@@ -36,7 +36,7 @@ SUCCESS {
 #### LOGIN
 
 ```http
-POST /users/login
+POST /v1/users/login
 ```
 <samp>
 Request
@@ -66,7 +66,7 @@ SUCCESS {
 #### USER INFO
 
 ```http
-GET /users/:id
+GET /v1/users/:id
 ```
 <samp>
 Request
