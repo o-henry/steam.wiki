@@ -70,7 +70,8 @@ Request
 
 ```js
 {
- id: "blahblah"
+ id: "blahblah",
+ token: 'eyJhbGci.efesffsfgse.asegasgas'
 }
 ```
 
