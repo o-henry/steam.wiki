@@ -67,3 +67,8 @@ ROLE 에 따른 CRUD 구현
 <samp>
 VERSIONING
 </samp>
+
+---
+<samp>
+EMAIL 인증
+</samp>
