@@ -103,7 +103,7 @@ Request
 ```js
 {
  id: "blahblah",
- role: "admin" or "publisher"
+ role: "admin" or "publisher",
  token: 'eyJhbGci.efesffsfgse.asegasgas'
 }
 ```
