@@ -131,7 +131,7 @@ SUCCESS 200 OK [
 
 ## GAME
 
-#### ALL GAME INFO(LIST)
+#### ALL GAME INFO
 
 ```http
 GET /v1/games
