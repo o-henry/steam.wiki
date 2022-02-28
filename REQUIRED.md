@@ -11,6 +11,10 @@ Migration
 <samp>
 File Upload
 
+<br/>
+
+1. postgres 
+2. s3
 </samp>
 
 ---
