@@ -59,7 +59,7 @@ SUCCESS 201 CREATED {
 ---
 
 
-#### USER INFO
+#### ONE USER INFO
 
 ```http
 GET /v1/users/:id
@@ -87,6 +87,43 @@ SUCCESS 200 OK {
     "phone": "010-0000-0000"
 }
 ```
+
+---
+
+#### ALL USER INFO
+
+```
+GET /v1/users
+```
+
+<samp>
+Request
+</samp>
+
+```js
+{
+ id: "blahblah",
+ role: "admin" or "publisher"
+ token: 'eyJhbGci.efesffsfgse.asegasgas'
+}
+```
+
+<samp>
+Response
+</samp>
+
+```js
+SUCCESS 200 OK [
+ {
+    "username": "TomH",
+    "age": 22,
+    "email": "alphabet@gmail.com",
+    "phone": "010-0000-0000" 
+ },
+ ... 
+]
+```
+
 
 
 
