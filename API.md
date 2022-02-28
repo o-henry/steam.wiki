@@ -120,7 +120,7 @@ SUCCESS 200 OK [
     "email": "alphabet@gmail.com",
     "phone": "010-0000-0000" 
  },
- ... 
+ // ... 
 ]
 ```
 
@@ -129,5 +129,29 @@ SUCCESS 200 OK [
 
 ---
 
-## PUBLISHER
+## GAME
 
+#### ALL GAME INFO(LIST)
+
+```http
+GET /v1/games
+```
+
+<samp>
+Response
+</samp>
+
+```js
+SUCCESS 200 OK [
+ {
+    "name": "pockemon",
+    "price": 35000,
+    "rate": 4.5,
+    "url": "www.youtube.com",
+    "publisher": "nintendo",
+    "created_at": "2022-02-02",
+    "updated_at": "2022-02-28"
+ },
+ // ...
+]
+```
