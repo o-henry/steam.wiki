@@ -125,6 +125,37 @@ SUCCESS 200 OK [
 ```
 
 
+---
+
+#### BLOCK USER
+
+```http
+PATCH /v1/users/:id
+```
+
+<samp>
+Request
+</samp>
+
+```js
+{
+ id: "blahblah",
+ role: "admin",
+ token: 'eyJhbGci.efesffsfgse.asegasgas'
+}
+```
+
+<samp>
+Response
+</samp>
+
+```js
+SUCCESS 200 OK {
+    "username": "blahblah",
+    "status": "ban"
+}
+```
+
 
 
 ---
