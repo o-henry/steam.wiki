@@ -92,7 +92,7 @@ SUCCESS 200 OK {
 
 #### ALL USER INFO
 
-```
+```http
 GET /v1/users
 ```
 
