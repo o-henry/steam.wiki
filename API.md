@@ -144,7 +144,7 @@ Response
 ```js
 SUCCESS 200 OK [
  {
-    "name": "pockemon",
+    "name": "pokemon",
     "price": 35000,
     "rate": 4.5,
     "url": "www.youtube.com",
