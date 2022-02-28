@@ -72,3 +72,8 @@ VERSIONING
 <samp>
 EMAIL 인증
 </samp>
+
+---
+<samp>
+COOKIE
+</samp>
