@@ -1,6 +1,6 @@
 <div align="center">
 
-![s-new](https://user-images.githubusercontent.com/48753593/155647721-520c3e42-4df8-4b51-8071-9079d49294a1.png)
+![Untitled](https://user-images.githubusercontent.com/48753593/155911267-63afde04-bc08-4119-9943-364c1eb97bbe.png)
 
 
 </div>
