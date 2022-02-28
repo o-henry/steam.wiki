@@ -13,7 +13,7 @@ File Upload
 
 <br/>
 
-1. postgres 
+1. postgre 
 2. s3
 </samp>
 
