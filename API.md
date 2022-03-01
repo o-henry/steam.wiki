@@ -12,11 +12,11 @@ Request
 
 ```js
 {
- id: "blahblah"
+ id: "blahblah",
  password: "1q2w3e4r!Q2#",
- age: 30
- email: "test@gmail.com"
- phone: "010-0000-0000"
+ age: 30,
+ email: "test@gmail.com",
+ phone: "010-0000-0000",
  certi_status: 1 
 }
 ```
