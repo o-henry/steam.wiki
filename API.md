@@ -124,6 +124,38 @@ SUCCESS 200 OK [
 ]
 ```
 
+
+---
+
+#### UPLOAD GAME
+
+```http
+POST /v1/games
+```
+
+<samp>
+Request
+</samp>
+
+```js
+{
+  "gamename": "pokemon",
+  "price": 35000,
+  "rate": 4.5,
+  "url": "www.youtube.com",
+  "role": "publisher",
+  "token": 'eyJhbGci.efesffsfgse.asegasgas'
+}
+```
+
+<samp>
+Response
+</samp>
+
+```js
+SUCCESS 201 CREATED 
+```
+
 ---
 
 ## GAME
@@ -141,7 +173,7 @@ Response
 ```js
 SUCCESS 200 OK [
  {
-    "name": "pokemon",
+    "gamename": "pokemon",
     "price": 35000,
     "rate": 4.5,
     "url": "www.youtube.com",
