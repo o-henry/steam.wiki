@@ -127,6 +127,36 @@ SUCCESS 200 OK [
 
 ---
 
+## GAME
+
+#### ALL GAME INFO
+
+```http
+GET /v1/games
+```
+
+<samp>
+Response
+</samp>
+
+```js
+SUCCESS 200 OK [
+ {
+    "gamename": "pokemon",
+    "price": 35000,
+    "rate": 4.5,
+    "url": "www.youtube.com",
+    "publisher": "nintendo",
+    "created_at": "2022-02-02",
+    "updated_at": "2022-02-28"
+ },
+ // ...
+]
+```
+
+
+---
+
 #### UPLOAD GAME
 
 ```http
@@ -154,35 +184,6 @@ Response
 
 ```js
 SUCCESS 201 CREATED 
-```
-
----
-
-## GAME
-
-#### ALL GAME INFO
-
-```http
-GET /v1/games
-```
-
-<samp>
-Response
-</samp>
-
-```js
-SUCCESS 200 OK [
- {
-    "gamename": "pokemon",
-    "price": 35000,
-    "rate": 4.5,
-    "url": "www.youtube.com",
-    "publisher": "nintendo",
-    "created_at": "2022-02-02",
-    "updated_at": "2022-02-28"
- },
- // ...
-]
 ```
 
 
