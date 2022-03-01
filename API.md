@@ -174,7 +174,8 @@ Request
   "rate": 4.5,
   "url": "www.youtube.com",
   "role": "publisher",
-  "token": 'eyJhbGci.efesffsfgse.asegasgas'
+  "token": 'eyJhbGci.efesffsfgse.asegasgas',
+  "file": File
 }
 ```
 
