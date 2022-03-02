@@ -1,20 +1,11 @@
 <samp>
-Migration
-<br />
-데이터베이스를 PostgreSQL에서 MySQL로 변경하기
-<br />
-* 클라이언트와의 인터페이스는 그대로 두고 구현부만 적합하게 변경
+DB Migration
 </samp>
 
 ---
 
 <samp>
-File Upload
-
-<br/>
-
-1. postgre 
-2. s3
+파일 업로드
 </samp>
 
 ---
@@ -22,7 +13,7 @@ File Upload
 <samp>
 DTO
 <br />
-dto가 필요한 이유를 적용하는 코드 
+dto가 필요한 이유
 </samp>
 
 <br />
@@ -56,7 +47,7 @@ interface LoginDto {
 ---
 
 <samp>
-핸드폰 인증
+핸드폰 / EMAIL  인증
 </samp>
 
 ---
@@ -73,11 +64,7 @@ VERSIONING
 </samp>
 
 ---
-<samp>
-EMAIL 인증
-</samp>
 
----
 <samp>
 COOKIE
 </samp>
@@ -85,4 +72,9 @@ COOKIE
 ---
 <samp>
 업로드 / 다운로드 서버 분할하기
+</samp>
+
+---
+<samp>
+검색용 Nosql 또는 Redis 알아보기
 </samp>
