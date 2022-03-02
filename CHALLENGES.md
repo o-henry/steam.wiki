@@ -81,3 +81,8 @@ EMAIL 인증
 <samp>
 COOKIE
 </samp>
+
+---
+<samp>
+업로드 / 다운로드 서버 분할하기
+</samp>
