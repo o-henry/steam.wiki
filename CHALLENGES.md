@@ -76,5 +76,5 @@ COOKIE
 
 ---
 <samp>
-검색용 Nosql 또는 Redis 알아보기
+검색용 Nosql 또는 Redis 알아본뒤 부하 테스트 해보기
 </samp>
