@@ -1,5 +1,5 @@
 <p align="center">
 <samp>
- steam
+ very light version of steam 
 </samp>
 </p>
